@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:nth-child(1) {
+    background-color: #3498db;
+    color: white;
+}
+
+button:nth-child(1):hover {
+    background-color: #2980b9;
+}
+
+button:nth-child(2) {
+    background-color: #2ecc71;
+    color: white;
+}
+
+button:nth-child(2):hover {
+    background-color: #27ae60;
+}
+
+#taskArea {
+    margin-top: 20px;
+}
+
+.task-input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: #9b59b6;
+    color: white;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #8e44ad;
+}
+
+.feedback {
+    margin-top: 10px;
+    color: #e74c3c;
+}
+
+.download-link {
+    display: block;
+    margin-top: 20px;
+    color: #3498db;
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encrypted Box</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h2 class="title">Encrypted Box</h2>
+        <div class="input-group">
+            <input type="file" id="fileInput" accept=".jpg,.png,.jpeg">
+            <div class="button-group">
+                <button onclick="encryptFile()">Encrypt</button>
+                <button onclick="startDecryptProcess()">Decrypt</button>
+            </div>
+        </div>
+        <div id="taskArea" class="hidden">
+            <div id="challengeArea"></div>
+            <input type="text" id="taskInput" placeholder="Enter your answer" class="task-input">
+            <button onclick="checkTask()" class="submit-btn">Submit</button>
+            <p id="feedback" class="feedback"></p>
+        </div>
+        <a id="downloadLink" download="encrypted.bin" class="download-link">Download Encrypted File</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
